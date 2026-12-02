@@ -1,0 +1,413 @@
+{
+  "cutoff": "2022-12-30",
+  "studies": [
+    {
+      "directory": "artifacts/etf-2022-inherited-state-20261201",
+      "files": {
+        "export.py": "a18a37b98ba68c6334420483267859f8bacca1420b8a95f4bb6bb26a423eaff0",
+        "protocol.md": "c6d333c400d9501cd0774677c63c2019f6d6543070f841cea6efb07a864f3194",
+        "replay.py": "3e9f7325f30275e1841dd8c94a633e3b25d86f25b074b19df7c2355ade40db13",
+        "report.md": "df61ed208d9a75f49c60ea92fb144b042158b648cfc354dc8f5eb864a368955c",
+        "routes.csv": "8ab3ce11bd7ca1bb4bbf615eb35ff379fc891416c91f286b1b8793d599a6ada1",
+        "verify.py": "5c54010caf37958771c610534d15482a57ca377fbd0d7320699db113a612eec4"
+      },
+      "local_replay_inputs": {
+        "results.json": "268b51e39139a53c6578431d289e552e946ad9a31828c384a023099d6a5b0b61"
+      }
+    },
+    {
+      "directory": "artifacts/etf-after-gate-capital-robustness-20261201",
+      "files": {
+        "comparison.csv": "f9e98473011a040f22bb87f1c06f014b05753fb10a78ffa70098b0168c071f60",
+        "export.py": "1b4c29117e065788b1fc765dd686b9d0c3fa6509d99496531a4afbb700bb2617",
+        "protocol.md": "7fe6c277663fdfb898ed3ec5e888a45188aef58ac8271481a6d22f1bdea2c4ff",
+        "replay.py": "9ce3c070f9bf7e1255e5f3271378afbc65749172909e19d8a0a5813e93d496c2",
+        "report.md": "482921785c87abb822a59b562b61884e79a967aee826c2d74570fc069b967ba7",
+        "verify.py": "25acc1eccb965c097c0621b45afcdc58069210862e58a27b3a9b139cd32c71af"
+      },
+      "local_replay_inputs": {
+        "results.json": "361530926c86db660a284e078e777de51b2fed87a985e470614b25e07b16682f"
+      }
+    },
+    {
+      "directory": "artifacts/etf-after-gate-directional-filter-20261201",
+      "files": {
+        "comparison.csv": "e9a2a3d157e464e73999e6d0381ff6e2965503fff3ff7fbffd37d56c9911c138",
+        "export.py": "8ea2959962471f75580fc3a7b28a6794835a11b4433a080015a9a86880107ba5",
+        "protocol.md": "48679d8795577b5c26bf5cc2551cf67ac7a4713f86b27ddab8b43975d5feb4ad",
+        "replay.py": "faab737f37000faf26bff7e9570818821a4d7efa8aad84ddf4f4c03be79902b9",
+        "report.md": "93aca2452cc089107d18ec01cc264987cabb272d0bf3e82946237e6c050c4f64",
+        "verify.py": "12274ed61a28861e8500b7c3cf4def63b098057222d7b1e103b752227726cfa4"
+      },
+      "local_replay_inputs": {
+        "results.json": "3b705795b4d37e5842fae550680e6a743518a5f5339355331ee1061d84429516"
+      }
+    },
+    {
+      "directory": "artifacts/etf-after-gate-equal-20261201",
+      "files": {
+        "comparison.csv": "20f82e89b8e2c16f940bb03bd408e731cf8bea182c6d3cd0e2216d08d264587b",
+        "export.py": "ceb062d6c4b9c2a752f3ff69e6c57cd0ccb387f3ddaa153ad705ffd2b39803a2",
+        "protocol.md": "9ddc5d74fac5e4b0b3b5b353a38726a0f6f44798b76ed1b345155f0881138e96",
+        "replay.py": "01f30a5bccbee953b1b5b248bfb253fd0ad68483cb43ff318cbf3d94ab110820",
+        "report.md": "5972f943736f1d7616cb4ddc4e0b6c4a034471a0b9ccc03411df96318c2bff91",
+        "verify.py": "f4a90c634b5735e96d44c2290c3f806681afeaf024ef9fc04580fac61b03c86b"
+      },
+      "local_replay_inputs": {
+        "results.json": "50f5731a94a6a41a9d5d840b0a0ff9464eb82141e0d67cb24dc8cf4533ea2032"
+      }
+    },
+    {
+      "directory": "artifacts/etf-after-gate-launch-sensitivity-20261201",
+      "files": {
+        "comparison.csv": "1550d3e6ed7f5fd2e8997fadf9d648fa8eb07cc1adf53bed64c8bcd72b99fc01",
+        "export.py": "96d5a0ef7b0facf28c4e069c6f5dd7cf579849965b25d997dc006e52fe7f84bb",
+        "protocol.md": "0fb95cad6b0f99bd2c09393e753a06b0346516a4dc15f59d0a6d58119e7d1242",
+        "replay.py": "0d4f9ed35884628a34bdfb6deb1bf725fd4372c6ef52af7ab7acc49a80d566c8",
+        "report.md": "9a96a7648c73c08c0a2e787f0cbdc939cce690ecb30dc4fe8ed284f8dcff3712",
+        "verify.py": "c68769f5b27c87e3c4b6a9f66f41d0638c787be350cfa00112c0340ee5285143"
+      },
+      "local_replay_inputs": {
+        "results.json": "423ed17ba681b9161ce8bc80db6c3fd2c00a84a3123f7b3aa7707e0486f41ed4"
+      }
+    },
+    {
+      "directory": "artifacts/etf-after-gate-second-deadband-20261201",
+      "files": {
+        "comparison.csv": "795b3b7e1e33f788014653e3a89408a81773fc8d855b74e422f7d9ea66603205",
+        "export.py": "4007130296f64c7d7bcedc667ace06f6dcf2050701495c7584ef0513b702e490",
+        "protocol.md": "f5f0fffd348bae369d7fe0e93ff53e788baec00d0c98e4736f09cb1dcd80f394",
+        "replay.py": "f7364128196a6b1b4ea1cc12f7c5fa93108384cd1a5198b70afac8fa3445abd5",
+        "report.md": "a71dc2ede2febf6e4c99884efd90774a55b8af6ebc4cfdf7b78505c3a3f5e18a",
+        "verify.py": "391cffc89d2778430b1e49c3ec87dba29f7bb78f12197769a72b6162b2bf9f33"
+      },
+      "local_replay_inputs": {
+        "results.json": "d9d97f8c7ce573e946e1262d3763171ff67735b4015aed4cad46aa7e1172448c"
+      }
+    },
+    {
+      "directory": "artifacts/etf-cap-decline-overlay-20261201",
+      "files": {
+        "comparison.csv": "2235c60d1683f1051aeab6990d214d65631bcde14d0153561af78362948bd526",
+        "diagnostics.py": "c7646d9e6eb12224128b87692560804c7af67861fc7005dec86d0eac6a313842",
+        "export.py": "3d70fb235b1b8d5e24978b3f2871eafb5f0829ce51b37d4802ed5045a659dc02",
+        "protocol.md": "161b8b87e772e5de2a1147bccc557cd6bedd94ae7aa085140b2d2563f53d404d",
+        "replay.py": "17a2c10f17caec029134b4c7459eb66b046ee0362a98c61e22dbe1e19567a9da",
+        "report.md": "76c3a7317c0335b19629139b88c20ca46ec97f45efbd7ad131a9bd7b5ebcd142",
+        "verify.py": "8df7d04f7ce8a04ac965c9c0a34829e45879a2cd7fda1a99eb473279b808d23e"
+      },
+      "local_replay_inputs": {
+        "results.json": "87bdb54863a804f23fe662858090909c0ca94e6a253a4460b7f1d9c83f12d5de"
+      }
+    },
+    {
+      "directory": "artifacts/etf-cap-recovery-overlay-20261201",
+      "files": {
+        "april_check.py": "6140fd28572aadad592a5945b2d049721a56d4e9ac0dcf3b595f9817d1d11e12",
+        "comparison.csv": "f545b8b0c7525669ff612cdfd36b28ad51848d3ed2d65f1db2d382e933fc13e3",
+        "export.py": "df7085458c22b04953eec59a2fcd481d79e06ca8b04e4c50b03db736e1d23b72",
+        "protocol.md": "78722feee633f5ed8da60d60a83489e0a99f1b07b9806b429f4bb07ed9345c2b",
+        "replay.py": "a7e9a952d7dfc2d70067fd613ab8eab7988e405e2b265f7d30728c7edef939e6",
+        "report.md": "365f43b6b212f8cca56ee7c4b543a07ff3e205a22bb25532823dbd7d32adab94",
+        "verify.py": "a962bec52c12471d7177dceb869b066e6afdde192db382ca47c50c81b55ba4bb"
+      },
+      "local_replay_inputs": {
+        "results.json": "88b0c53776129f88079ca68d54f76c6ee5b385c03c0dc7aed3bb60fa8623260f"
+      }
+    },
+    {
+      "directory": "artifacts/etf-causal-score-centering-20261201",
+      "files": {
+        "comparison.csv": "f4c55d7af5eeb121d9cfe06d0ab6ba0857f1321cb2971dc737812013c4b5ec03",
+        "export.py": "8d2682a9af42ea9613959d34ef8ee0254c9d3f3d3ae6cd5b8d9befd0b27036d5",
+        "protocol.md": "1d87e6e66cf222c35f9a37e844785e5108a94d4c5d7f41625244ef660e3b54e7",
+        "quality.py": "6f1199208a7d1994a73b533fb6513af593a747fac10c25decc5314a313bd9552",
+        "replay.py": "b4462ec6f859e50f7125dfec6e723ae9e55f91ba52d2b389c83b90095a917a28",
+        "report.md": "f791bbdb4f28b9efcf65485409c65ee5a32f12460369d8074b12ccc827de9bde",
+        "verify.py": "c4bd824054b91128ab944da7b78752303f864b4da4a197862145715e56d1dafa"
+      },
+      "local_replay_inputs": {
+        "quality.json": "b85e542578af3f3ddfc7c5149aa10a1c7b95a0af56f355af98d1595d15060698",
+        "results.json": "fb142b77b6e89f59c7fbea71c366396ad4a68e5468e28439563400a81e78f3ae"
+      }
+    },
+    {
+      "directory": "artifacts/etf-equal-drawdown-mechanism-20261202",
+      "files": {
+        "comparison.csv": "79af3a3435b5e0de05cb0d267ae00fb2070a412af08540e9b36e53661a772fa8",
+        "export.py": "4edc5666e1e89a74720d39d806af5c141029295837d829e6272ca2918dde1353",
+        "peak_attribution.json": "1a4d8918ebe046767c6e503d3927e8f61cc469ffdc30c32ecf8c5b8fb4be8d6f",
+        "peak_attribution.py": "17b73ed4576f94b7291724ea5819c18972f254a1ac4c6d222a77a942a4cf7270",
+        "protocol.md": "55146c5c342d3f6a6316d5248643aacb76318fccbc58a210afcd5bdc7f824abe",
+        "replay.py": "88c9b3916d8525c7544a656e22af7de1852ceff759b49dadfc95f9b0a41594b2",
+        "report.md": "df8d96603dd39ebadcbfc55ae39d23e8d1a6eba89b0d52203e352313a11221fb",
+        "verify.py": "4e8f974c8a1ad15b356117729ac4b26eb4b4d2b41c12ddd82b47ddb2c5ee69d2"
+      },
+      "local_replay_inputs": {
+        "results.json": "e91eca1a88297699cdad06459948974f40252aac343ac7f39a81cc385f59809a"
+      }
+    },
+    {
+      "directory": "artifacts/etf-equal-maturity-aligned-20261202",
+      "files": {
+        "comparison.csv": "740460cc443553bc2b1462d1ab6dcd4312d3e8aa76e14e13c8a606d871239a7f",
+        "export.py": "53c6d35d8b96acfa969daae83a51f88f2964cae02222ce73de3e702cb00cc953",
+        "protocol.md": "062f3b2e596843a40cb912aaff38a05bb64c9c83b16042875d99446dbd318d0b",
+        "replay.py": "1f50682de851fb0c29e53200d98c9cc29e430b26990af23dbdf5ca8fb9b42bf5",
+        "report.md": "8d295d61b750c642993191f242a51cea85676e5844b53c7569cbd5d1e9dce6b0",
+        "startup.json": "e9ebdd844ce495c1497cebcc3b246a303d027766b0169bdd9b055465cbb5ea46",
+        "startup.py": "ff294647d1f5d4a43db419abe3c3dbbc0cc376343b2fc1fb1b73b473b6c61e0f",
+        "verify.py": "805220342d8ca7553a9fa307e4ba9c68a076294ef2abc6427d4c65e57da662d8"
+      },
+      "local_replay_inputs": {
+        "results.json": "36013b6816e84e358258f97c972c9e35023a35a4a99aa41946b0486279a6233c"
+      }
+    },
+    {
+      "directory": "artifacts/etf-five-day-confirmation-20261201",
+      "files": {
+        "comparison.csv": "2a20e720dacbc6f13906aec7fa75f7298bb8d894f285a93258977c6ec3acbca9",
+        "export.py": "49501f58f6271e408e4300ca257b899a7528c8c4587f972dd277bf5d5c8fadaf",
+        "protocol.md": "0f184595a1a0e361029ac5982e3581588271fb66263a026e675ac6d561221895",
+        "replay.py": "c7c837d4486dc4466fcb82e426f2c9d282aa601e81a42ebca4573ce56d231bd4",
+        "report.md": "fdf36dc37ceaa5a12280abda97da015bd7b07e2156f72e5c302062f909e97797",
+        "verify.py": "cd79410e98a5de8e4e4d837497240b2eaf32ba55e386bf26cda3fa4f26f1d031"
+      },
+      "local_replay_inputs": {
+        "results.json": "1c554f7bd37bcba6575c30010e0d139fa44f58357551b602ab0da9f3efb01254"
+      }
+    },
+    {
+      "directory": "artifacts/etf-held-choice-path-20261128",
+      "files": {
+        "export.py": "55fc54db9745b91a4cde16f0fe3c152750ea933bb0c5a50393caaa0b6ce246ad",
+        "protocol.md": "9b180962173562c14aee0854ed16b843531328039724b6a10444dc75098888a7",
+        "replay.py": "b1a59d4adc94490f5a62de7b5c600d2e0ed6ccc4b7a301b77fbb45a210dff9d4",
+        "report.md": "6ef6e73275b5d250e2155a9263730f963bbdccc3f9da10e353a36072af911044",
+        "verify.py": "8cf1c8c31e3775cf2334857827926714f4637fc79ac2fcfb5cce217d0c207ead"
+      },
+      "local_replay_inputs": {
+        "results.json": "e3cb2d51cf713902c4add4f65a312623b5a2b161abb700ea0837b74d17825c1d",
+        "scores.csv": "ac3a70a42722ed0847680494595e277a0674d30082b32ea9f7faff637549b1c7"
+      }
+    },
+    {
+      "directory": "artifacts/etf-matched-equal-allocation-20261128",
+      "files": {
+        "anchors.csv": "4e91f92a059d073eb7f84b51563db35f913d6fc05eca1c3dc1195ef9210ef81b",
+        "protocol.md": "88ba8e5ee7d7aca0733e32f76b6834ffb9b7bf23ce3eea167730169609621342",
+        "replay.py": "e851abf841e026eac7ba3fa61dd0dfc70e82de36fb19618f56ab9a2e77d26674",
+        "report.md": "94d1732159a850bdf5974c0870427db6acf99456d7d5996a1af8ab3a3f4aec04",
+        "verify.py": "3906e1992a0237eab1217d2a73f1e5d187b13875d59a1b56aa94912dba10e454"
+      },
+      "local_replay_inputs": {
+        "results.json": "72689eea43f77b73f8fcf4123ad09d3ba774f2dee4a44846ac3adf26d114bbf6"
+      }
+    },
+    {
+      "directory": "artifacts/etf-matched-holding-attribution-20261128",
+      "files": {
+        "export.py": "2abf9786af006230576a6a1d22ba161923c9a2d0000a7a81824de08920a4ee8f",
+        "protocol.md": "1c26b3a86e208edde9da4380eafd367eca251e2153cede757c1fc87827c1f9a2",
+        "replay.py": "d95459df4cf8c292d1dc0f9e60a27f51bd4511ae3b89e6f435c73169e2c55355",
+        "report.md": "bddadfb298761c8a0f07a09b88793775dfc298e18dcf3d59eca508165f60f5c2",
+        "verify.py": "5d6307588871908639204e9d959311ffb3dac2bd8dc212dbc80107e58ca88d79"
+      },
+      "local_replay_inputs": {
+        "contributions.csv": "eb3cac2b539d4346c7a5d9ce64aa7ad5ac694dbe42f8a7fa7e58212abab6a175",
+        "results.json": "e65ebbb9f3c9d4ac557cfa97c00d5f67d12862b215aea3a0b35bba54527cfad0"
+      }
+    },
+    {
+      "directory": "artifacts/etf-matured-score-selector-20261201",
+      "files": {
+        "comparison.csv": "9b525877871beb2fc3ed14bf999869a170eb6c9673102c8ee5d15c0975dba73f",
+        "export.py": "ec1d2f877b43a358d6bf70c2c016e38626d784c4ebc7d2de9f013fd8d886f8c6",
+        "jan_check.py": "9e61fc3b260a5c5dc4849a38ad0757567cf4e7215ffd28d53192a05ddb83b00f",
+        "protocol.md": "9cbd7bd32c12d29bcb7f05a28d4d6c19045476a1ab6d3b9ffd13c0f4649a84cd",
+        "quality_check.py": "d8eafdb9544d76ca44ea95b1a004624ffb819c5e0b77aac76612519c607aef32",
+        "replay.py": "183af8c88181106dc6895d631ac6b25359c3db6e576c3c8d596780075c5b436f",
+        "report.md": "545399cc7b82ab4c126481e67f9132b8b388f136ab8bdfb8298adeac4267433f",
+        "verify.py": "260ba44dc428c024f99a192da617d4093abbdd5148d7268f71fef99bd1a44170"
+      },
+      "local_replay_inputs": {
+        "results.json": "81f77fadab0870a766e79710e0a20c327b98c067a809eed0a174b9a3450251ac"
+      }
+    },
+    {
+      "directory": "artifacts/etf-one-lot-refinement-20261201",
+      "files": {
+        "comparison.csv": "7b2b26f9ed42313e9208bef81ce09955a91c657cf83fb89f3308526f63d19fa5",
+        "export.py": "0af56be062d7c0dd7e23078e6ca48f644488d384b1718f2f9c84db27eeaf6658",
+        "opening.py": "4fda81fb6efba868fcee2682eaa8a82e2fc3affc1387b1ecc489b0818b9a854d",
+        "protocol.md": "fba43072f59d864871ec7354175004438ba6b6ac91c716c42e724e4e6ce0db92",
+        "replay.py": "64aebbb51ca07c00ba4edf2abf3e9d8238e5bb9039918bfb131d39ac488f4068",
+        "report.md": "d765135917722c45b8f6e2211faea23de38beb00075991f132e30b55e8615511",
+        "verify.py": "5950a5f4560f613becb1620f755a53fb52510e1e3344b24de7f89aca11035a92"
+      },
+      "local_replay_inputs": {
+        "results.json": "7160dc52a4b71749dc15955cea6efebf8ef529cd4915fdc3e8fe62756cda0473"
+      }
+    },
+    {
+      "directory": "artifacts/etf-one-way-state-crossover-20261201",
+      "files": {
+        "comparison.csv": "4359441773f0a02cd1b226d013855b9dba62169b8977da3179a9c3518f373a62",
+        "export.py": "a0ca64ce2eaf949f067960170595f6dbbe927bbe8a5d8328f84dc6dffd8d8a4d",
+        "protocol.md": "b8c09c30c2d45665e18521b88bed16bc079d2a737d9b4a44dff4f7e52b6e1384",
+        "replay.py": "4cfcc07de9ca18755c9600f095c1bdbe291d38c7f7360c0c30ed32823c13502d",
+        "report.md": "c472dfb6e15fc82dea85994762e86fa7b22bf94cd0973249c9ba0302f26486b0",
+        "verify.py": "c0a6e32ece04d63b7932933a73a9c13514db4a94c0378c448ba1d26a395e81b3"
+      },
+      "local_replay_inputs": {
+        "results.json": "1a3901db40a1628a9bdf7a0032c46992c2f6599b296df0604f646be7251ed591"
+      }
+    },
+    {
+      "directory": "artifacts/etf-one-way-target-20261201",
+      "files": {
+        "comparison.csv": "d7ecfc1b00880c29b573042c7106cc7a4e56a4a6efb81686bdb2897550d9867d",
+        "export.py": "681ad909a1218995e5850775088c45a11e879eeddb4ad4e355ddc69e553da7d4",
+        "protocol.md": "56ce3530ca58aa6db58c1f0ba29bf0e7c981cb05ec718cdded9f0b81cfeca62d",
+        "replay.py": "e04af8cec715fadcc321647de4849bf1cada53b39141a93c2a1ca33a1bd1bdfe",
+        "report.md": "5893b395afcb11ecd4ac34ccd7ea0b7252fe56655d5c68d65ecb9671e25d6321",
+        "verify.py": "51e8daa9bbe0214a22e328c1874134cb47fa7ea69e6dbf770b30dd7e65a94dce"
+      },
+      "local_replay_inputs": {
+        "results.json": "36112af1abd6ec68f2781ea3fa4a47fae36f267d96ae510c9e0135bc4be8c0ba"
+      }
+    },
+    {
+      "directory": "artifacts/etf-pair-half-shrink-20261201",
+      "files": {
+        "comparison.csv": "54a2d824e1c7d06f51d481842fbfbbed83225cceb935673e6b652c8f94f55bea",
+        "export.py": "046754c6f1459819f7c4fdb1628964fdaf669007a62ff765e2c13e80dde0ef3d",
+        "protocol.md": "3165bd200d120df412f3daab0674340785d90fe37654ce745ced549ae3db6a50",
+        "replay.py": "b724cea824692404e2bd529a916cb3a0e3484d121e83151c8e946823bef51b28",
+        "report.md": "36988a2a1756639d9766b46cfa8761989371c0446cb885d2c12c6d757d9bcfcf",
+        "verify.py": "20fb5b307386d6edfccd481ade72f1d29cdf020b00663b2a3483335b79ad2d19"
+      },
+      "local_replay_inputs": {
+        "results.json": "2a223463226af7917297dbcc2a76150088210078fa1610001fe3d8c7430a5cc5"
+      }
+    },
+    {
+      "directory": "artifacts/etf-risk-allocation-attribution-20261202",
+      "files": {
+        "continuous.json": "0e5f57c6acdf2f50b26d6050b6ab631c53db0816ea886dc190f1b06d5eec876a",
+        "continuous.py": "40d75a29ccd8c25bca4a1e11839f075176b77f9c66c830ce065b3c7501cee666",
+        "daily_pnl.py": "e0be738b24763ca1564ef3678dd4d3cdeb35fa81f560d23c7545e817249331a6",
+        "fixed_proposals.py": "c4505a2d647b4dbf63cc27b3757a55ea506bab83ad12b4d537772ab5effc4192",
+        "protocol.md": "633c7955383ab14c547a46b964394c6a9c395692430426685584aa8f9ebc2a45",
+        "report.md": "431cd07e94124e1d22bdc264e9fba89b4c190fcbab345f6be84801943f4d683d"
+      },
+      "local_replay_inputs": {
+        "fixed_proposals.json": "145267cc586e289d2e4862b19bb31dbdfb1901e3706e225fbb65d4dee7778811"
+      }
+    },
+    {
+      "directory": "artifacts/etf-selected-pair-downside-20261202",
+      "files": {
+        "comparison.csv": "283cbc381ab6176a0ac36d9cc649a9ec6e04fc6c249b9a78b53de8ac3e16145e",
+        "crossover_2022.json": "7c1b438e4552a6779e6eefba62a816466545b435105807ae4e56f7dcd49a1871",
+        "crossover_2022.py": "e1aba3b2139fe7d56c58689391318824aa1e40bbd0e8704ba815050256494743",
+        "export.py": "9d965a3abaa8f6493630898cec9fa2a981e33cec5b9bf42815a77ce02a9858ce",
+        "protocol.md": "4c080fd5cc8ffcf16fc14bb3ab4fffd4b4fbc4faa8c4b5a92cd62cebfdc34466",
+        "replay.py": "bc94b60eb103e6021a54ea7e5e41d2a05d638926adc131dbde79b2115628ec31",
+        "report.md": "d2c4fafac2d394354359b983899418187bcc0416ec7d38a28fbb3cd3cb9b9a4d",
+        "risk.json": "9787895a8e7567d1e810034ee2301a281453b836336f8a77558fe3367661a989",
+        "risk_and_return.py": "c84922e0a632e68599fbcc8256d6e49bb088c13ff6c7100a0229e8ec785ed1d7",
+        "verify.py": "3e6b15c75e2b1da861fe6002490b0a77b644d903f88978f6e665ffb5c0794dfc"
+      },
+      "local_replay_inputs": {
+        "results.json": "08bff595d77a5928bf91cddca057d232f676f768c010c5271e2e32b17c77fd7c"
+      }
+    },
+    {
+      "directory": "artifacts/etf-selected-pair-inverse-vol-20261201",
+      "files": {
+        "comparison.csv": "d6f915cf127cd3f058d8f9577812652d7ae631273fba78dab0dc4daa15ffe564",
+        "crossover_2022.json": "789c74cc3880cb6e422bf42e199cd160219f9f122ae77b813f2f7540ec96eb50",
+        "crossover_2022.py": "dc725a82006cf1e9aa87f63b118418bebc10608ce082a884df2cb7f896050ede",
+        "export.py": "103e7e22b8e522c19dd2f5cf1b98bebfd0bdd1a5a9ebf462f0f273c8596e3bdf",
+        "protocol.md": "cf16c1fdc12bbc4274bd068661388c69761fcf21382cee1cf46cef0a1f5ea0d6",
+        "replay.py": "62653e99d8717e458d9fb3f0c2ab9870e86afa9c582627c7a8c5ebb21191c68c",
+        "report.md": "44603316ace84ad8bc693cbfc54bfa37eb663e891caf31e3b09adc40a6dc6233",
+        "risk_check.py": "27bc2be9d9d7711787902e97dcfabd712b332fb64842648ae3dd79150d9c0e5a",
+        "verify.py": "f09f7a0591749241114b3843d3341a35aa539a947905cceb369f45bd3efe252b"
+      },
+      "local_replay_inputs": {
+        "results.json": "ea1fed890942e9b6679e5db0e6b36f6f890d033df2a12c7498a8ac79343d3411"
+      }
+    },
+    {
+      "directory": "artifacts/etf-staggered-attribution-20261128",
+      "files": {
+        "attribute.py": "14941ed6e7aaac6160882660cc88f672bcec418fcab8762abe445d93d8a33356",
+        "protocol.md": "f509fb4e65f0a087233bdc20fb77203623754d3bc2d157edf34770261a204146",
+        "report.md": "3354c817f4b38e3d142d818f4e5f61ade474565e8875fde371c3972fd522f4e2",
+        "verify.py": "c8d3c3d9ed487f8a611cdbe232e59ad5aa5839e56ad686631257ac15334ff824"
+      },
+      "local_replay_inputs": {
+        "attribution.json": "090ecafcb2a577f2f4e3bf37e7c4a447cc047e9ab2c4d0341ed27cd4d6783251",
+        "results.json": "573ada2a76a47807416a5a4d16fa6d0c61c0110fad6a4f702498c07e23f2ba38"
+      }
+    },
+    {
+      "directory": "artifacts/etf-staggered-rebalance-20261128",
+      "files": {
+        "protocol.md": "29918f755f54ce126075b6c39cd70ffd79b722c6d50e290887c29e68728338d2",
+        "replay.py": "fa2ef239cd1f90fc856ca9c8117f4da50d978fc7fb742f919550b4a6c9bea144",
+        "report.md": "379ff2005ca1e81bd2acd03b22866cb40635960709c08f4e1e37917c9b75bf3e",
+        "verify.py": "1e68065256635ed98cfd4701d2b8a2382f65bf83ab7de1c0295d5326e5267fa4"
+      },
+      "local_replay_inputs": {
+        "results.json": "9822184d65f3f6f79e595fc30fa7a84df6b5101313e008abcdac81e65e6946d2"
+      }
+    },
+    {
+      "directory": "artifacts/etf-third-buffer-ab-20261201",
+      "files": {
+        "comparison.csv": "fec481959a041347e192e1672822f322a117fcd76edc6f1b381708c3ed7cd57a",
+        "export.py": "1895318dfaea438dd6070a4ba19d8a7a77c49c27d9cdc15bacf47bbd5dba6684",
+        "protocol.md": "98cd5126707b649609bc99f0445f4b42ecc56bca9d17c3e5a16fb75d7d9577b6",
+        "replay.py": "36c10caf3dc566c76df94dba1d7ba5478a32075b7f55e0873e24e7824dc0fcf3",
+        "report.md": "3684739b09ac949d5b5fdbb1964da6f80f5000bd40a170a75ead412400fc7d67",
+        "verify.py": "38f18763d3069856836c1f7f072af5aebe294ea617f4b9549092fcd6040d00ea"
+      },
+      "local_replay_inputs": {
+        "results.json": "92152bee1dbc7b279ee2d452621a6bbcca940d7de39680fe89ab93e4053019af"
+      }
+    },
+    {
+      "directory": "artifacts/etf-tilt-agreement-20261202",
+      "files": {
+        "comparison.csv": "3740a8a77b16e9fe55ee3dc9fc77231326c4d2c239582e35f96c37993d9477a4",
+        "export.py": "335d559b58b4f30e95a08ad4adf9aa65a192b3a978d0b5a5eaecf95f9e160f78",
+        "matched_preview.json": "eb63f3a392d5adda157fd18fbce4d54808d5ffe7d15c7bd2160e40cbcccd94ad",
+        "matched_preview.py": "10dce0b986d830fb928fb67e9112cb3843b94777eff67782a56eaa7b04d76dd3",
+        "protocol.md": "b5779aac516ac6eca845eb81e7b523429fff9aea70ea0c3e91de999322210dc7",
+        "replay.py": "a6f44bbe9304425ae5e59572d14cb5a4d6bc6b1c332eb6f60b55c8b0da6fe1b1",
+        "report.md": "537e4e2d42c79da0194aa899e74afd0830eaa09578764dd1bc145b472d0642de",
+        "verify.py": "fe8b39e3be42747e4c64121f8a528938fbbbfb1d1e45796aa52988fc558a4fb0"
+      },
+      "local_replay_inputs": {
+        "results.json": "4252f360be4fde9655e685ee0071565a32d3a1a8381d5dbd214c13b425f0d9a5"
+      }
+    },
+    {
+      "directory": "artifacts/etf-two-selected-weighting-20261201",
+      "files": {
+        "comparison.csv": "b01192cf69b83d1403c73230d08ffaff962358e3004c5863dee5500e8a9bf94a",
+        "export.py": "5149fcc8b49b582a3ef2b97c2d28fba4922b942d47b285fd88bf0e52c7f4d654",
+        "protocol.md": "111e6bd3ff2f9475eaaab6f8be9387515df08d9aba1948e9476c4dccd48215c3",
+        "replay.py": "56ff248579f36739b2f7358b552edef55d0bb3784a0ebb820b9f2646e8c7d998",
+        "report.md": "5da052b6a5be1b9185955eabc6a6e5fc06aed08f4796965a56327d937c1b0b52",
+        "verify.py": "8e0fd8f95184b2e0f2c8047b44f8243c82d77b322bd9210d321aed17e3c5e913"
+      },
+      "local_replay_inputs": {
+        "results.json": "befe6292095af4483cfce5ab43a62161a1212b47619a9ec0fccdeee7debe5956"
+      }
+    }
+  ]
+}
